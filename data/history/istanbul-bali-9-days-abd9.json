@@ -306,6 +306,11 @@
         "date": "2026-11-28",
         "price": 637,
         "currency": "EUR"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 670,
+        "currency": "EUR"
       }
     ]
   }
